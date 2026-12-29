@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "nebula_roots",
+  "version": "${version}",
+  "name": "Nebula Roots 星云树根",
+  "description": "① tree_roots：世界生成时给自然生成的树从树干基部向外放射 1–3 条「长根」，每条连续 5 格（*_wood，贴地不悬空、随坡上下 1 格、优先朝不出区块的方向不截短）；② giant_cherry：樱花树林里按稀有度长「星云巨樱花树 2.0」（40 根原木主干+4 主枝 + 503 块叶伞形花冠 + 4 条 5 格长根 + 18 处樱花花瓣）；③ 旧存档迁移：玩家附近区块里的旧版「3×3 一圈 8 块」环形根会自动收敛成长根、清掉悬空残留根（1.5.4：以树干为单位迁移+跨存档登记，旧环形根一棵不漏；1.5.0 起，用户 2026-12-26 反馈）。1.4.0 根形台阶碰撞体、1.4.1 脚下实心支撑检查保留。",
+  "authors": [
+    "lai123434",
+    "Doubao"
+  ],
+  "license": "MIT",
+  "icon": "assets/nebula_roots/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nebula.roots.NebulaRootsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "nebula_roots.mixins.json"
+  ]
+}

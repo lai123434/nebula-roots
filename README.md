@@ -5,6 +5,7 @@ Minecraft **1.20.1 Fabric** 模组：让树从树干基部向外长出 **1–3 �
 - 模组版本：**1.5.5**（2026-12-26）
 - 材质包：**NebulaCream 5.5.0 SteamFantasyOverworld**（mc1.20.1）
 - 模组 ID / 包名：`nebula_roots` / `com.nebula.roots`
+- 许可证：MIT（见 `mod/LICENSE`）
 
 ## 功能
 
@@ -64,4 +65,4 @@ gradle build --offline   # 或 gradle build
 ## 说明
 
 - 地表花草的世界生成密度在 5.5.0 中**未调整**（本轮只做树叶几何减面与花瓣收敛）。
-- 本项目为个人学习/创作项目，暂未指定开源许可证，版权归作者所有。
+- 本项目采用 MIT 许可证，见 `mod/LICENSE`。
