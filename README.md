@@ -52,17 +52,17 @@ gradle build --offline   # 或 gradle build
 
 ## AI 自动试玩
 
-`tools/ai_player.py` 配合观察桥模组（nebula-agent-bridge）在无头客户端里自动进场、走路、测碰撞、挖根、跑新地区森林并生成 23 张实拍报告。判定规则：单块 26 邻域同种根 ≥5 才算旧环残留（密林里两条长根相接是正常的）。
+`ai_player.py` 配合观察桥模组（nebula-agent-bridge）在无头客户端里自动进场、走路、测碰撞、挖根、跑新地区森林并生成 23 张实拍报告。判定规则：单块 26 邻域同种根 ≥5 才算旧环残留（密林里两条长根相接是正常的）。脚本体积较大（60 KB），随上方下载直链分发。
 
 ## 目录
 
-- `mod/`：Fabric 模组源码（`com.nebula.roots`）
-- `tools/`：AI 玩家脚本
-- `docs/CHANGELOG.md`：完整迭代记录（README §一–§二十一）
+- `mod/`：Fabric 模组源码（`com.nebula.roots`，含 `src/main/resources` 数据与资源）
+- `docs/CHANGELOG.md`：版本迭代摘要（完整 §一–§二十一 记录见[交付 README 直链](https://aka.doubaocdn.com/s/mNIk58GCAS)）
 - `docs/SELF_CHECK_PROMPT.md`：多维度自检提示词清单
 - `.github/workflows/release.yml`：打 `v*` tag 自动构建并发布 jar
 
 ## 说明
 
 - 地表花草的世界生成密度在 5.5.0 中**未调整**（本轮只做树叶几何减面与花瓣收敛）。
+- 仓库暂未托管 jar/zip 二进制与 `icon.png`（平台文本接口限制），以上方直链为准；如需正式 GitHub Release，可在网页端上传资产，或配置 git 凭据后推送。
 - 本项目采用 MIT 许可证，见 `mod/LICENSE`。
